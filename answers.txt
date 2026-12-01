@@ -1,0 +1,4 @@
+Q1: Terraform compares the state with the real world and plans to create a new container. User must change the infrastructure through code because it is predictable, repeatable, and traceable.
+Q2: terraform.tfstate contain sentsitive data like secrets, tokens, or connection details
+Q3: Terraform provisions and manages the container and surrounding infrastructure, while Ansible configures software and settings inside the target
+Q4: The cloud provider secures the data centre. User secure password on the cloud VM. 
